@@ -1,33 +1,49 @@
-# Employee Payroll Prediction System
+# AI Credit Card Advisor 💳
 
 ## Project Description
+AI Credit Card Advisor is a Python-based application that helps users choose the best credit card based on their needs. It uses a CSV dataset containing credit card information and AI-powered search to recommend suitable cards.
 
-This project is developed using Python, NumPy, Pandas, and Machine Learning.
-
-### Features
-
-- Employee Details Input
-- Annual Salary Calculation
-- Monthly Salary Calculation
-- PF Calculation
-- ESI Calculation
-- Tax Deduction
-- Net Salary Calculation
-- Data Analysis using NumPy
-- Employee Data using Pandas DataFrame
-- Salary Prediction using Linear Regression
+## Features
+- Read credit card details from CSV
+- AI-based credit card recommendation
+- Compare cashback, forex fee, annual fee, and lounge access
+- Fast search using ChromaDB
+- Natural language queries using Ollama
 
 ## Technologies Used
-
 - Python
-- NumPy
 - Pandas
-- Scikit-Learn
+- Ollama
+- ChromaDB
+- Sentence Transformers
 
-## Machine Learning Algorithm
+## Dataset
+The dataset contains:
+- Card Name
+- Country
+- Cashback
+- Forex Fee
+- Annual Fee
+- Lounge Access
+- Best For
 
-Linear Regression
+## Installation
 
-## Author
+Install the required packages:
 
-Vinith Mathew
+bash
+pip install pandas chromadb sentence-transformers ollama
+
+
+## Run the Project
+
+bash
+python credit_card_analyzer.py
+
+
+## Example Questions
+
+- Best credit card for travel?
+- Which card has zero forex fee?
+- Best cashback card in India?
+- Which card provides lounge access?
